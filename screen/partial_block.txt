@@ -1,0 +1,3 @@
+seed 42, positions 30-44: 11 of 15 cells equal
+572285 other windows (seeds 0-2000, starts 0-285): maximum 4 of 15; windows with >= 5 cells equal: 0; mean 0.21
+cells that differ (cell, published, generated): [('D13', np.float64(32.0), 29.0), ('J13', np.float64(26.0), 27.0), ('L13', np.float64(33.0), 30.1), ('O13', np.float64(26.5), 28.5)]

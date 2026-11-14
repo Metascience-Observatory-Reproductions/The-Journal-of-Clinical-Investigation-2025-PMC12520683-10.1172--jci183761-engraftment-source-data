@@ -1,0 +1,31 @@
+rows with r >= 0.97 (seed, start position, row):
+   (1, 0, ('All CD45.2 cells', 4))
+   (1, 45, ('All CD45.2 cells', 8))
+   (1, 30, ('All CD45.2 cells', 12))
+   (1, 15, ('All CD45.2 cells', 16))
+   (42, 0, ('Myeloid cells', 4))
+   (42, 15, ('Myeloid cells', 8))
+   (42, 45, ('Myeloid cells', 12))
+   (42, 15, ('CD8 T cells', 8))
+
+best r per row (r, seed, start):
+   All CD45.2 cells  week  4: r = 1.000, seed 1, start 0
+   All CD45.2 cells  week  8: r = 1.000, seed 1, start 45
+   All CD45.2 cells  week 12: r = 1.000, seed 1, start 30
+   All CD45.2 cells  week 16: r = 1.000, seed 1, start 15
+   Myeloid cells     week  4: r = 1.000, seed 42, start 0
+   Myeloid cells     week  8: r = 1.000, seed 42, start 15
+   Myeloid cells     week 12: r = 1.000, seed 42, start 45
+   Myeloid cells     week 16: r = 0.933, seed 888, start 173
+   B cells           week  4: r = 0.937, seed 2000, start 199
+   B cells           week  8: r = 0.920, seed 2568, start 46
+   B cells           week 12: r = 0.934, seed 1601, start 205
+   B cells           week 16: r = 0.933, seed 3368, start 267
+   CD4 T cells       week  4: r = 0.930, seed 1997, start 154
+   CD4 T cells       week  8: r = 0.922, seed 4821, start 279
+   CD4 T cells       week 12: r = 0.953, seed 838, start 257
+   CD4 T cells       week 16: r = 0.936, seed 2162, start 140
+   CD8 T cells       week  4: r = 0.939, seed 981, start 260
+   CD8 T cells       week  8: r = 1.000, seed 42, start 15
+   CD8 T cells       week 12: r = 0.935, seed 4310, start 11
+   CD8 T cells       week 16: r = 0.933, seed 1842, start 174
