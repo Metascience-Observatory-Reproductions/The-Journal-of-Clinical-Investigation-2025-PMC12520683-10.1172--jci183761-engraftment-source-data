@@ -13,6 +13,10 @@
 Zhang N, Wang Q, Chen G, Liu L, Wang Z, Ma L, Liang Y, Wu J, Li X, Liu X, Zhou F. "Jab1 promotes immune evasion and progression in acute myeloid leukemia models under oxidative stress." *The Journal of Clinical Investigation* 2025; 135(20): e183761.
 [doi:10.1172/JCI183761](https://doi.org/10.1172/JCI183761) · [Europe PMC](https://europepmc.org/article/PMC/PMC12520683).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in `jci-135-183761-s021.xlsx`, listed in the article as "Supporting data values" (open access, PMC Open Access bucket). Its sheet `Figure 3K` holds five tables of 4 rows × 15 values: All CD45.2 cells, Myeloid cells, B cells, CD4 T cells, CD8 T cells. Each row is one week (4, 8, 12, 16), with 5 columns each under the headings WT, HET and KO. `figure_3K.csv` is a transcription of the whole sheet (20 rows; `transcribe.py` rebuilds it from the workbook).
@@ -177,7 +181,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the National Natural Science Foundation of China (Grant Nos. 82370176 and 82500204), the Key Research and Development Program of Hubei Province (Grant No. 2023BCB025), and the Natural Science Foundation of Chongqing, China (Grant No. CSTB2025NSCQ-GPX1181)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
