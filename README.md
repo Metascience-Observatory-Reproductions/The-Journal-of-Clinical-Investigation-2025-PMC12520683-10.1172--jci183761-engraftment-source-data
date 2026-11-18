@@ -35,6 +35,8 @@ No sentence in the paper says that any of these values were simulated or generat
 One seeded program per seed draws the rows in a fixed order, 15 values per call:
 
 ```python
+import numpy as np
+
 rs = np.random.RandomState(1)                       # All CD45.2 cells
 wk4  = rs.normal(25, 2, 15); wk16 = rs.normal(32, 3, 15)
 wk12 = rs.normal(40, 4, 15); wk8  = rs.normal(38, 5, 15)
